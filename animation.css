@@ -1,0 +1,722 @@
+/* ===== ANIMATION STYLES ===== */
+
+/* ===== KEYFRAMES ===== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideLeft {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideRight {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes zoomOut {
+    from {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    10%, 30%, 50%, 70%, 90% {
+        transform: translateX(-2px);
+    }
+    20%, 40%, 60%, 80% {
+        transform: translateX(2px);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes floatDelay {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    0%, 50% {
+        opacity: 1;
+    }
+    51%, 100% {
+        opacity: 0;
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+    }
+    50% {
+        box-shadow: 0 0 30px rgba(255, 215, 0, 0.8), 0 0 40px rgba(255, 215, 0, 0.6);
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    25% {
+        transform: scale(1.05);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    75% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes rubberBand {
+    0% {
+        transform: scale(1);
+    }
+    30% {
+        transform: scaleX(1.25) scaleY(0.75);
+    }
+    40% {
+        transform: scaleX(0.75) scaleY(1.25);
+    }
+    50% {
+        transform: scaleX(1.15) scaleY(0.85);
+    }
+    65% {
+        transform: scaleX(0.95) scaleY(1.05);
+    }
+    75% {
+        transform: scaleX(1.05) scaleY(0.95);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes jello {
+    0%, 11.1%, 100% {
+        transform: translate3d(0, 0, 0);
+    }
+    22.2% {
+        transform: skewX(-12.5deg) skewY(-12.5deg);
+    }
+    33.3% {
+        transform: skewX(6.25deg) skewY(6.25deg);
+    }
+    44.4% {
+        transform: skewX(-3.125deg) skewY(-3.125deg);
+    }
+    55.5% {
+        transform: skewX(1.5625deg) skewY(1.5625deg);
+    }
+    66.6% {
+        transform: skewX(-0.78125deg) skewY(-0.78125deg);
+    }
+    77.7% {
+        transform: skewX(0.390625deg) skewY(0.390625deg);
+    }
+    88.8% {
+        transform: skewX(-0.1953125deg) skewY(-0.1953125deg);
+    }
+}
+
+@keyframes rotateIn {
+    0% {
+        transform: rotate(-200deg);
+        opacity: 0;
+    }
+    100% {
+        transform: rotate(0);
+        opacity: 1;
+    }
+}
+
+@keyframes flipInX {
+    0% {
+        transform: perspective(400px) rotateX(90deg);
+        opacity: 0;
+    }
+    40% {
+        transform: perspective(400px) rotateX(-20deg);
+    }
+    60% {
+        transform: perspective(400px) rotateX(10deg);
+        opacity: 1;
+    }
+    80% {
+        transform: perspective(400px) rotateX(-5deg);
+    }
+    100% {
+        transform: perspective(400px) rotateX(0deg);
+        opacity: 1;
+    }
+}
+
+@keyframes flipInY {
+    0% {
+        transform: perspective(400px) rotateY(90deg);
+        opacity: 0;
+    }
+    40% {
+        transform: perspective(400px) rotateY(-20deg);
+    }
+    60% {
+        transform: perspective(400px) rotateY(10deg);
+        opacity: 1;
+    }
+    80% {
+        transform: perspective(400px) rotateY(-5deg);
+    }
+    100% {
+        transform: perspective(400px) rotateY(0deg);
+        opacity: 1;
+    }
+}
+
+/* ===== ANIMATION CLASSES ===== */
+
+/* Fade Animations */
+.fade-in {
+    animation: fadeIn 1s ease-out;
+}
+
+.fade-in-up {
+    animation: fadeInUp 1s ease-out;
+}
+
+.fade-in-down {
+    animation: fadeInDown 1s ease-out;
+}
+
+.fade-in-left {
+    animation: fadeInLeft 1s ease-out;
+}
+
+.fade-in-right {
+    animation: fadeInRight 1s ease-out;
+}
+
+/* Slide Animations */
+.slide-up {
+    animation: slideUp 1s ease-out;
+}
+
+.slide-down {
+    animation: slideDown 1s ease-out;
+}
+
+.slide-left {
+    animation: slideLeft 1s ease-out;
+}
+
+.slide-right {
+    animation: slideRight 1s ease-out;
+}
+
+/* Zoom Animations */
+.zoom-in {
+    animation: zoomIn 1s ease-out;
+}
+
+.zoom-out {
+    animation: zoomOut 1s ease-out;
+}
+
+/* Motion Animations */
+.bounce {
+    animation: bounce 2s infinite;
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+.float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.float.delay {
+    animation: floatDelay 4s ease-in-out infinite;
+    animation-delay: -2s;
+}
+
+.shake {
+    animation: shake 1s ease-in-out;
+}
+
+.glow {
+    animation: glow 2s ease-in-out infinite;
+}
+
+.heartbeat {
+    animation: heartbeat 2s ease-in-out infinite;
+}
+
+/* Complex Animations */
+.rubber-band {
+    animation: rubberBand 1s ease-in-out;
+}
+
+.jello {
+    animation: jello 1s ease-in-out;
+}
+
+.rotate-in {
+    animation: rotateIn 1s ease-out;
+}
+
+.flip-in-x {
+    animation: flipInX 1s ease-out;
+}
+
+.flip-in-y {
+    animation: flipInY 1s ease-out;
+}
+
+/* ===== TYPING ANIMATION ===== */
+.typing-animation {
+    overflow: hidden;
+    white-space: nowrap;
+    /* Removed blinking cursor border */
+    animation: typing 3s steps(20, end);
+    animation-delay: 0.5s;
+}
+
+/* ===== FLOATING ANIMATIONS ===== */
+.floating {
+    animation: float 3s ease-in-out infinite;
+}
+
+.floating.delay {
+    animation-delay: -1.5s;
+}
+
+/* ===== HOVER ANIMATIONS ===== */
+.hover-float:hover {
+    animation: float 1s ease-in-out;
+}
+
+.hover-pulse:hover {
+    animation: pulse 1s ease-in-out;
+}
+
+.hover-bounce:hover {
+    animation: bounce 1s ease-in-out;
+}
+
+.hover-shake:hover {
+    animation: shake 0.5s ease-in-out;
+}
+
+.hover-glow:hover {
+    animation: glow 1s ease-in-out;
+}
+
+.hover-rubber-band:hover {
+    animation: rubberBand 1s ease-in-out;
+}
+
+.hover-jello:hover {
+    animation: jello 1s ease-in-out;
+}
+
+.hover-heartbeat:hover {
+    animation: heartbeat 1s ease-in-out;
+}
+
+/* ===== SCROLL ANIMATIONS ===== */
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+}
+
+.scroll-animate.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.scroll-animate.slide-left.animate {
+    transform: translateX(0);
+}
+
+.scroll-animate.slide-right.animate {
+    transform: translateX(0);
+}
+
+.scroll-animate.zoom-in.animate {
+    transform: scale(1);
+}
+
+.scroll-animate.rotate-in.animate {
+    transform: rotate(0);
+}
+
+/* ===== ANIMATION DELAYS ===== */
+.delay-1 {
+    animation-delay: 0.2s;
+}
+
+.delay-2 {
+    animation-delay: 0.4s;
+}
+
+.delay-3 {
+    animation-delay: 0.6s;
+}
+
+.delay-4 {
+    animation-delay: 0.8s;
+}
+
+.delay-5 {
+    animation-delay: 1s;
+}
+
+/* ===== ANIMATION DURATIONS ===== */
+.duration-fast {
+    animation-duration: 0.5s;
+}
+
+.duration-normal {
+    animation-duration: 1s;
+}
+
+.duration-slow {
+    animation-duration: 2s;
+}
+
+.duration-slower {
+    animation-duration: 3s;
+}
+
+/* ===== LOADING ANIMATIONS ===== */
+.loading-fade-out {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* ===== PARALLAX EFFECT ===== */
+.parallax {
+    transform: translateZ(0);
+    will-change: transform;
+}
+
+/* ===== SMOOTH SCROLL INDICATOR ===== */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: var(--gradient-primary);
+    z-index: 9999;
+    transition: width 0.3s ease;
+}
+
+/* ===== STAGGER ANIMATIONS ===== */
+.stagger-animate {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.stagger-animate.animate {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.6s ease-out;
+}
+
+.stagger-animate:nth-child(1) { transition-delay: 0.1s; }
+.stagger-animate:nth-child(2) { transition-delay: 0.2s; }
+.stagger-animate:nth-child(3) { transition-delay: 0.3s; }
+.stagger-animate:nth-child(4) { transition-delay: 0.4s; }
+.stagger-animate:nth-child(5) { transition-delay: 0.5s; }
+.stagger-animate:nth-child(6) { transition-delay: 0.6s; }
+.stagger-animate:nth-child(7) { transition-delay: 0.7s; }
+.stagger-animate:nth-child(8) { transition-delay: 0.8s; }
+
+/* ===== COUNTER ANIMATION ===== */
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.counter {
+    animation: countUp 1s ease-out;
+}
+
+/* ===== MORPHING SHAPES ===== */
+@keyframes morphShape {
+    0% {
+        border-radius: 50%;
+    }
+    25% {
+        border-radius: 25% 75%;
+    }
+    50% {
+        border-radius: 75% 25%;
+    }
+    75% {
+        border-radius: 25% 75% 75% 25%;
+    }
+    100% {
+        border-radius: 50%;
+    }
+}
+
+.morph-shape {
+    animation: morphShape 4s ease-in-out infinite;
+}
+
+/* ===== TEXT REVEAL ANIMATION ===== */
+@keyframes textReveal {
+    0% {
+        width: 0;
+        opacity: 0;
+    }
+    50% {
+        width: 100%;
+        opacity: 0.5;
+    }
+    100% {
+        width: 100%;
+        opacity: 1;
+    }
+}
+
+.text-reveal {
+    overflow: hidden;
+    animation: textReveal 2s ease-out;
+}
+
+/* ===== BACKGROUND ANIMATION ===== */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.gradient-animate {
+    background-size: 200% 200%;
+    animation: gradientShift 4s ease infinite;
+}
+
+/* ===== HOVER SCALE EFFECT ===== */
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+/* ===== ENTRANCE ANIMATIONS ===== */
+.entrance-animation {
+    opacity: 0;
+    animation-fill-mode: both;
+}
+
+.entrance-animation.animate {
+    opacity: 1;
+}
+
+/* ===== INFINITE ANIMATIONS ===== */
+.infinite {
+    animation-iteration-count: infinite;
+}
+
+/* ===== PAUSED STATE ===== */
+.paused {
+    animation-play-state: paused;
+}
+
+/* ===== REDUCED MOTION ===== */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    
+    .typing-animation {
+        animation: none;
+        border-right: none;
+    }
+    
+    .floating,
+    .bounce,
+    .pulse {
+        animation: none;
+    }
+}

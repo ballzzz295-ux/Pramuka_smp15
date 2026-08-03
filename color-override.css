@@ -1,0 +1,114 @@
+/* Color Override - Button Colors to Yellow */
+
+/* Hero subtitle - change to yellow */
+.hero-subtitle {
+    color: var(--accent-gold) !important;
+}
+
+/* Primary buttons - change to yellow */
+.btn-primary,
+.filter-btn.active,
+.filter-btn:hover,
+.hero-buttons .btn-primary {
+    background: var(--accent-gold) !important;
+    color: var(--primary-maroon) !important;
+    border-color: var(--accent-gold) !important;
+}
+
+.btn-primary:hover {
+    background: var(--accent-light-gold) !important;
+    color: var(--primary-maroon) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(218, 165, 32, 0.3) !important;
+}
+
+/* Secondary buttons - keep outline style but yellow */
+.btn-secondary {
+    background: transparent !important;
+    color: var(--accent-gold) !important;
+    border: 2px solid var(--accent-gold) !important;
+}
+
+.btn-secondary:hover {
+    background: var(--accent-gold) !important;
+    color: var(--primary-maroon) !important;
+}
+
+/* Override untuk warna utama */
+.hero-title,
+.section-title,
+.mascot-name,
+h1, h2, h3, h4, h5, h6 {
+    color: var(--primary-maroon) !important;
+}
+
+/* Override untuk backgrounds maroon */
+.value-item:hover,
+.achievement-category,
+.schedule-day,
+.mascot-traits .trait {
+    background: var(--primary-maroon) !important;
+    border-color: var(--primary-maroon) !important;
+}
+
+/* Override untuk gradients */
+.hero {
+    background: var(--gradient-overlay), linear-gradient(45deg, rgba(128, 0, 32, 0.85), rgba(218, 165, 32, 0.3)), url('../assets/hero.jpg') center/cover !important;
+}
+
+/* Override untuk accent colors */
+.mascot-tooltip,
+.gallery-number,
+.note-card,
+.featured-badge {
+    background: var(--accent-gold) !important;
+    color: var(--primary-maroon) !important;
+}
+
+/* Override untuk borders dan dividers */
+.section-divider,
+.history-text blockquote,
+.value-detailed-card:hover,
+.leader-image,
+.aruna-frame,
+.schedule-item {
+    border-color: var(--accent-gold) !important;
+}
+
+/* Override untuk icons */
+.card-icon i,
+.benefit-icon i,
+.timeline-icon,
+.schedule-day i,
+.schedule-time i,
+.news-category.achievement,
+.action-item i,
+.mascot-motto i {
+    color: var(--accent-gold) !important;
+}
+
+/* Override untuk text colors - exclude hero-subtitle */
+.leader-position,
+.mascot-subtitle,
+.council-member p,
+.activity-title,
+.news-category.event {
+    color: var(--primary-maroon) !important;
+}
+
+/* Override untuk hover states */
+.btn-secondary:hover,
+.benefit-card:hover .benefit-icon {
+    color: var(--primary-maroon) !important;
+}
+
+/* Navigation active state */
+.nav-link.active {
+    color: var(--accent-gold) !important;
+}
+
+/* Footer adjustments */
+.footer-brand h3,
+.footer-links h4 {
+    color: var(--accent-gold) !important;
+}

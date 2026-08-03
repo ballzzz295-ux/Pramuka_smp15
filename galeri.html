@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri - Sultan Scout</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/extended.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="assets/logo.png" alt="Sultan Scout Logo" class="nav-logo">
+                <span class="nav-title">Sultan Scout</span>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Beranda</a></li>
+                <li class="nav-item"><a href="tentang-kami.html" class="nav-link">Tentang Kami</a></li>
+                <li class="nav-item"><a href="maskot.html" class="nav-link">Maskot</a></li>
+
+                <li class="nav-item"><a href="kegiatan.html" class="nav-link">Kegiatan</a></li>
+                <li class="nav-item"><a href="galeri.html" class="nav-link active">Galeri</a></li>
+                <li class="nav-item"><a href="prestasi.html" class="nav-link">Prestasi</a></li>
+                <li class="nav-item"><a href="index.html#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content fade-in-up">
+                <h1>Galeri Kegiatan</h1>
+                <p>Dokumentasi momen berharga dalam berbagai kegiatan kepramukaan</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Beranda</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Galeri</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section (from index.html) -->
+    <section id="gallery" class="gallery" style="padding: 100px 0;">
+        <div class="container">
+            <div class="gallery-filter fade-in-up">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="training">Latihan</button>
+                <button class="filter-btn" data-filter="camping">Kemah & Upacara</button>
+                <button class="filter-btn" data-filter="competition">Lomba</button>
+                <button class="filter-btn" data-filter="community">Baksos</button>
+                <button class="filter-btn" data-filter="event">Acara</button>
+            </div>
+            
+            <div class="gallery-grid" id="gallery-grid">
+
+                <!-- Latihan -->
+                <div class="gallery-item fade-in-up" data-category="training" data-lightbox="gallery">
+                    <img src="gallery/Latihan.jpeg" alt="Latihan Pramuka" data-caption="Latihan rutin anggota pramuka Sultan Scout">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Latihan Rutin</h4>
+                            <p>Pembentukan karakter & keterampilan</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-up" data-category="training" data-lightbox="gallery">
+                    <img src="gallery/latgab.jpeg" alt="Latihan Gabungan" data-caption="Latihan gabungan antar pangkalan pramuka">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Latihan Gabungan</h4>
+                            <p>Kolaborasi antar pangkalan</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kemah & Upacara -->
+                <div class="gallery-item fade-in-up" data-category="camping" data-lightbox="gallery">
+                    <img src="gallery/gelar_senja.jpeg" alt="Gelar Senja" data-caption="Kegiatan Gelar Senja Sultan Scout">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Gelar Senja</h4>
+                            <p>Upacara penghormatan senja hari</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-up" data-category="camping" data-lightbox="gallery">
+                    <img src="gallery/Gelar senja.jpeg" alt="Gelar Senja 2" data-caption="Momen kebersamaan dalam Gelar Senja">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Gelar Senja</h4>
+                            <p>Kebersamaan & semangat juang</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-up" data-category="camping" data-lightbox="gallery">
+                    <img src="gallery/upacara.jpeg" alt="Upacara Pramuka" data-caption="Upacara resmi kepramukaan Sultan Scout">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Upacara</h4>
+                            <p>Disiplin & penghormatan bendera</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-up" data-category="camping" data-lightbox="gallery">
+                    <img src="gallery/hari_jadi_pramuka.jpeg" alt="Hari Jadi Pramuka" data-caption="Peringatan Hari Jadi Pramuka Sultan Scout">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Hari Jadi Pramuka</h4>
+                            <p>Peringatan & syukuran bersama</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lomba -->
+                <div class="gallery-item fade-in-up" data-category="competition" data-lightbox="gallery">
+                    <img src="gallery/piala.jpeg" alt="Piala Lomba" data-caption="Koleksi piala prestasi Sultan Scout">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Koleksi Piala</h4>
+                            <p>Bukti prestasi terbaik kami</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-up" data-category="competition" data-lightbox="gallery">
+                    <img src="gallery/penyerahan_piala.jpeg" alt="Penyerahan Piala" data-caption="Momen penyerahan piala juara lomba">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Penyerahan Piala</h4>
+                            <p>Kebanggaan meraih prestasi</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-up" data-category="competition" data-lightbox="gallery">
+                    <img src="gallery/gibs.jpeg" alt="Lomba GIBS" data-caption="Keikutsertaan dalam lomba GIBS">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Lomba GIBS</h4>
+                            <p>Bersaing di tingkat yang lebih tinggi</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-up" data-category="competition" data-lightbox="gallery">
+                    <img src="gallery/piala_gibs.jpeg" alt="Piala GIBS" data-caption="Piala kejuaraan GIBS Sultan Scout">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Piala GIBS</h4>
+                            <p>Juara kompetisi tingkat kota</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Baksos -->
+                <div class="gallery-item fade-in-up" data-category="community" data-lightbox="gallery">
+                    <img src="gallery/brbagi_takjil.jpeg" alt="Berbagi Takjil" data-caption="Kegiatan berbagi takjil di bulan Ramadhan">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Berbagi Takjil</h4>
+                            <p>Peduli sesama di bulan Ramadhan</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-up" data-category="community" data-lightbox="gallery">
+                    <img src="gallery/jiarah.jpeg" alt="Ziarah" data-caption="Kegiatan ziarah makam pahlawan">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Ziarah</h4>
+                            <p>Menghormati jasa para pahlawan</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Acara / Event -->
+                <div class="gallery-item fade-in-up" data-category="event" data-lightbox="gallery">
+                    <img src="gallery/fotobox.jpeg" alt="Foto Bersama" data-caption="Momen kebersamaan anggota Sultan Scout">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Foto Bersama</h4>
+                            <p>Kenangan indah bersama satu keluarga</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item fade-in-up" data-category="event" data-lightbox="gallery">
+                    <img src="gallery/rapat.jpeg" alt="Rapat Pengurus" data-caption="Rapat perencanaan kegiatan Sultan Scout">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Rapat Pengurus</h4>
+                            <p>Koordinasi & perencanaan program</p>
+                        </div>
+                        <div class="gallery-zoom">
+                            <i class="fas fa-search-plus"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <div class="footer-logo">
+                            <img src="assets/logo.png" alt="Sultan Scout Logo">
+                            <div class="brand-text">
+                                <h3>Sultan Scout</h3>
+                                <p>Digitalisasi Pangkalan SMPN 15 Banjarmasin</p>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            Bersama Aruna dan Kirana, kami membangun generasi yang peduli lingkungan dan berkarakter kuat.
+                        </p>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Halaman</h4>
+                        <ul>
+                            <li><a href="index.html">Beranda</a></li>
+                            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                            <li><a href="maskot.html">Maskot</a></li>
+                            <li><a href="kegiatan.html">Kegiatan</a></li>
+                            <li><a href="galeri.html">Galeri</a></li>
+                            <li><a href="prestasi.html">Prestasi</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <div class="copyright">
+                        <p>&copy; 2024 Sultan Scout. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/script.js"></script>
+    <script src="js/animation.js"></script>
+    <script src="js/components.js"></script>
+</body>
+</html>

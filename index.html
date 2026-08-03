@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sultan Scout - Digitalisasi Pangkalan SMPN 15 Banjarmasin. Membangun karakter pemuda melalui kegiatan kepramukaan yang mendidik dan menyenangkan.">
+    <meta name="keywords" content="pramuka, scout, smp 15 banjarmasin, sultan scout, kepramukaan, pendidikan karakter">
+    <meta name="author" content="Sultan Scout">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Sultan Scout - Digitalisasi Pangkalan SMPN 15 Banjarmasin">
+    <meta property="og:description" content="Membangun karakter pemuda melalui kegiatan kepramukaan yang mendidik dan menyenangkan">
+    <meta property="og:type" content="website">
+    
+    <title>Sultan Scout - Digitalisasi Pangkalan SMPN 15 Banjarmasin</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/extended.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/color-override.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <img src="assets/logo.png" alt="Sultan Scout Logo" class="loading-logo">
+            <div class="loading-spinner"></div>
+            <p class="loading-text">Memuat Sultan Scout...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="assets/logo.png" alt="Sultan Scout Logo" class="nav-logo">
+                <span class="nav-title">Sultan Scout</span>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Beranda</a>
+                </li>
+                <li class="nav-item">
+                    <a href="tentang-kami.html" class="nav-link">Tentang Kami</a>
+                </li>
+                <li class="nav-item">
+                    <a href="maskot.html" class="nav-link">Maskot</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="kegiatan.html" class="nav-link">Kegiatan</a>
+                </li>
+                <li class="nav-item">
+                    <a href="galeri.html" class="nav-link">Galeri</a>
+                </li>
+                <li class="nav-item">
+                    <a href="prestasi.html" class="nav-link">Prestasi</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Kontak</a>
+                </li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title fade-in-up">
+                    SULTAN SCOUT
+                </h1>
+                
+                <p class="hero-subtitle fade-in-up delay-1">
+                    Digitalisasi Pangkalan SMPN 15 Banjarmasin
+                </p>
+                
+                <p class="hero-description fade-in-up delay-2">
+                    Membangun karakter pemuda melalui kegiatan kepramukaan yang mendidik, menyenangkan, dan bermakna untuk masa depan yang lebih baik.
+                </p>
+                
+                <div class="hero-buttons fade-in-up delay-3">
+                    <a href="tentang-kami.html" class="btn btn-primary ripple">
+                        <i class="fas fa-rocket"></i>
+                        Gabung Sekarang
+                    </a>
+                    <a href="tentang-kami.html" class="btn btn-secondary ripple">
+                        <i class="fas fa-info-circle"></i>
+                        Pelajari Lebih Lanjut
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-mascots">
+                <div class="mascot aruna floating">
+                    <img src="mascot/Aruna.png" alt="Aruna - Maskot Sultan Scout">
+                    <div class="mascot-tooltip">Aruna - Pemimpin Berani</div>
+                </div>
+                <div class="mascot kirana floating delay">
+                    <img src="mascot/kirana.png" alt="Kirana - Maskot Sultan Scout">
+                    <div class="mascot-tooltip">Kirana - Teladan Cerdas</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title fade-in-up">Pertanyaan yang Sering Diajukan</h2>
+                <div class="section-divider"></div>
+                <p class="section-description fade-in-up">
+                    Jawaban untuk pertanyaan umum seputar Sultan Scout
+                </p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item fade-in-up">
+                    <div class="faq-question" data-faq="1">
+                        <h4>Bagaimana cara bergabung dengan Sultan Scout?</h4>
+                        <div class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer" id="faq-1">
+                        <p>Untuk bergabung dengan Sultan Scout, siswa SMPN 15 Banjarmasin dapat mendaftar melalui:</p>
+                        <ul>
+                            <li>Guru pembimbing pramuka di sekolah</li>
+                            <li>Datang langsung saat kegiatan latihan rutin (Sabtu, 14:00-17:00)</li>
+                            <li>Menghubungi kontak yang tersedia di website</li>
+                        </ul>
+                        <p>Tidak ada biaya pendaftaran dan terbuka untuk semua siswa yang berminat.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item fade-in-up delay-1">
+                    <div class="faq-question" data-faq="2">
+                        <h4>Apa saja perlengkapan yang dibutuhkan?</h4>
+                        <div class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer" id="faq-2">
+                        <p>Perlengkapan dasar yang dibutuhkan meliputi:</p>
+                        <ul>
+                            <li>Seragam pramuka lengkap (baju, celana/rok, topi, dasi)</li>
+                            <li>Sepatu hitam dan kaos kaki putih</li>
+                            <li>Buku tulis dan alat tulis</li>
+                            <li>Botol minum dan bekal</li>
+                        </ul>
+                        <p>Untuk kegiatan khusus seperti kemah, akan ada daftar perlengkapan tambahan yang akan diinformasikan.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item fade-in-up delay-2">
+                    <div class="faq-question" data-faq="3">
+                        <h4>Apakah ada biaya untuk mengikuti kegiatan?</h4>
+                        <div class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer" id="faq-3">
+                        <p>Kegiatan rutin mingguan tidak dikenakan biaya. Namun untuk kegiatan khusus seperti:</p>
+                        <ul>
+                            <li>Kemah dan perkemahan (biaya konsumsi dan transportasi)</li>
+                            <li>Lomba di luar sekolah (transportasi dan akomodasi)</li>
+                            <li>Study tour dan kunjungan edukatif</li>
+                        </ul>
+                        <p>Akan ada iuran sesuai kebutuhan yang akan dimusyawarahkan bersama.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item fade-in-up delay-3">
+                    <div class="faq-question" data-faq="4">
+                        <h4>Bagaimana sistem kenaikan tingkat dalam pramuka?</h4>
+                        <div class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer" id="faq-4">
+                        <p>Sistem kenaikan tingkat berdasarkan:</p>
+                        <ul>
+                            <li><strong>Ramu:</strong> Tingkat awal untuk anggota baru</li>
+                            <li><strong>Rakit:</strong> Setelah menguasai keterampilan dasar</li>
+                            <li><strong>Terap:</strong> Tingkat lanjutan dengan keterampilan khusus</li>
+                        </ul>
+                        <p>Evaluasi dilakukan melalui ujian praktik dan teori yang dinilai oleh pembina.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item fade-in-up delay-4">
+                    <div class="faq-question" data-faq="5">
+                        <h4>Apakah kegiatan pramuka wajib untuk semua siswa?</h4>
+                        <div class="faq-toggle">
+                            <i class="fas fa-plus"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer" id="faq-5">
+                        <p>Di SMPN 15 Banjarmasin, kegiatan pramuka adalah ekstrakurikuler pilihan. Namun sangat direkomendasikan karena:</p>
+                        <ul>
+                            <li>Membantu pembentukan karakter siswa</li>
+                            <li>Melatih kepemimpinan dan kerjasama</li>
+                            <li>Memberikan pengalaman berorganisasi</li>
+                            <li>Mendapat nilai plus dalam penilaian karakter</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title fade-in-up">Lokasi Sultan Scout</h2>
+                <div class="section-divider"></div>
+                <p class="section-description fade-in-up">
+                    Tempat berlatih dan berkumpul Pangkalan Sultan Scout
+                </p>
+            </div>
+            
+            <div class="location-content">
+                <div class="location-info fade-in-left">
+                    <div class="location-card">
+                        <div class="location-header">
+                            <div class="location-icon">
+                                <i class="fas fa-school"></i>
+                            </div>
+                            <h3>SMPN 15 Banjarmasin</h3>
+                        </div>
+                        
+                        <div class="location-details">
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="detail-text">
+                                    <strong>Alamat:</strong><br>
+                                    Jl. Kuin Sel. No.6, Kuin Sel.<br>
+                                    Kec. Banjarmasin Utara., Kota Banjarmasin<br>
+                                    Kalimantan Selatan 70124
+                                </div>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="detail-text">
+                                    <strong>Telepon:</strong><br>
+                                    (0511) 3301006
+                                </div>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="detail-text">
+                                    <strong>Email:</strong><br>
+                                    info@smpn15banjarmasin.sch.id
+                                </div>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="detail-text">
+                                    <strong>Jam Latihan:</strong><br>
+                                    Sabtu, 14:00 - 17:00 WIB
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="location-directions">
+                            <a href="https://maps.app.goo.gl/pJcB3KYAS5a1bF7AA" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-directions"></i>
+                                Petunjuk Arah
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-map fade-in-right">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://maps.google.com/maps?width=100%25&amp;height=400&amp;hl=id&amp;q=SMPN%2015%20Banjarmasin+(SMPN%2015%20Banjarmasin)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Lokasi SMPN 15 Banjarmasin">
+                        </iframe>
+                        <div class="map-overlay">
+                            <div class="map-info">
+                                <i class="fas fa-map-pin"></i>
+                                <span>SMPN 15 Banjarmasin</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title fade-in-up">Hubungi Kami</h2>
+                <div class="section-divider"></div>
+                <p class="section-description fade-in-up">
+                    Jangan ragu untuk menghubungi kami jika ada pertanyaan atau ingin bergabung
+                </p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info fade-in-left">
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-icon whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>WhatsApp</h4>
+                                <p>Chat langsung dengan kami</p>
+                                <a href="https://wa.me/6285654083618" target="_blank" class="contact-link">
+                                    <span>+62 856-5408-3618</span>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon instagram">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Instagram</h4>
+                                <p>Ikuti kegiatan terbaru kami</p>
+                                <a href="https://instagram.com/pramukasmpn15bjm" target="_blank" class="contact-link">
+                                    <span>@pramukasmpn15bjm</span>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-card">
+                            <div class="contact-icon email">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>Kirim pesan formal</p>
+                                <a href="mailto:sultanscout@smpn15banjarmasin.sch.id" class="contact-link">
+                                    <span>sultanscout@smpn15banjarmasin.sch.id</span>
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form fade-in-right">
+                    <div class="form-container">
+                        <h3>Kirim Pesan</h3>
+                        <p>Atau isi formulir di bawah ini untuk menghubungi kami</p>
+                        
+                        <form class="message-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Nama Lengkap</label>
+                                <input type="text" id="name" name="name" required>
+                                <i class="fas fa-user form-icon"></i>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required>
+                                    <i class="fas fa-envelope form-icon"></i>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="phone">No. Telepon</label>
+                                    <input type="tel" id="phone" name="phone">
+                                    <i class="fas fa-phone form-icon"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subjek</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Pilih subjek...</option>
+                                    <option value="join">Ingin Bergabung</option>
+                                    <option value="info">Informasi Kegiatan</option>
+                                    <option value="suggestion">Saran & Masukan</option>
+                                    <option value="cooperation">Kerjasama</option>
+                                    <option value="other">Lainnya</option>
+                                </select>
+                                <i class="fas fa-list form-icon"></i>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Pesan</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                                <i class="fas fa-comment-alt form-icon"></i>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary form-submit">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Kirim Pesan</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-brand fade-in-up">
+                        <div class="footer-logo">
+                            <img src="assets/logo.png" alt="Sultan Scout Logo">
+                            <div class="brand-text">
+                                <h3>Sultan Scout</h3>
+                                <p>Digitalisasi Pangkalan SMPN 15 Banjarmasin</p>
+                            </div>
+                        </div>
+                        <p class="footer-description">
+                            Membangun generasi muda yang berkarakter, mandiri, dan berwawasan lingkungan 
+                            melalui kegiatan kepramukaan yang edukatif dan menyenangkan.
+                        </p>
+                        <div class="footer-social">
+                            <a href="https://instagram.com/pramukasmpn15bjm" target="_blank" class="social-link instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://facebook.com/pramukasmpn15bjm" target="_blank" class="social-link facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="https://wa.me/6285654083618" target="_blank" class="social-link whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <a href="mailto:sultanscout@smpn15banjarmasin.sch.id" class="social-link email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-links fade-in-up delay-1">
+                        <h4>Navigasi</h4>
+                        <ul>
+                            <li><a href="index.html">Beranda</a></li>
+                            <li><a href="tentang-kami.html">Tentang Kami</a></li>
+                            <li><a href="maskot.html">Maskot</a></li>
+                            <li><a href="kegiatan.html">Kegiatan</a></li>
+                            <li><a href="#contact">Kontak</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-links fade-in-up delay-2">
+                        <h4>Informasi</h4>
+                        <ul>
+                            <li><a href="galeri.html">Galeri</a></li>
+                            <li><a href="prestasi.html">Prestasi</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#location">Lokasi</a></li>
+                            <li><a href="#contact">Kontak</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-contact fade-in-up delay-3">
+                        <h4>Kontak</h4>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Jl. Kuin Sel. No.6, Kuin Sel.<br>Kec. Banjarmasin Utara, Kota Banjarmasin<br>Kalimantan Selatan 70124</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>(0511) 3301006</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>sultanscout@smpn15banjarmasin.sch.id</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Sabtu: 14:00 - 17:00 WIB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <div class="copyright">
+                        <p>&copy; 2024 Sultan Scout - Digitalisasi Pangkalan SMPN 15 Banjarmasin. All rights reserved.</p>
+                    </div>
+                    <div class="footer-credits">
+                        <p>Dibuat dengan <i class="fas fa-heart"></i> untuk kemajuan Pramuka Indonesia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Kembali ke atas">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript Files -->
+    <script src="js/script.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/animation.js"></script>
+</body>
+</html>
